@@ -1,1 +1,1 @@
-superadmin|aplicaciones company|Aplicaciones Company
+superadmin|Aplicaciones|Aplicaciones Company
