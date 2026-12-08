@@ -2,3 +2,4 @@ superadmin|Aplicaciones|Aplicaciones Company
 admin|liraddulce|Dulce Caori
 admin|accesibilidadn|BLind accessibility
 admin|kevinsanchezs|accesorios para jieshuo
+admin|juniper|juniper
