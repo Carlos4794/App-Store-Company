@@ -1,0 +1,6 @@
+# Respaldo de perfiles App Store Company; rol|usuario_privado|nombre_publico|activo
+superadmin|aplicaciones|Aplicaciones Company|true
+admin|liraddulce|Dulce Caori|true
+admin|accesibilidadn|BLind accessibility|true
+admin|kevinsanchezs|accesorios para jieshuo|true
+admin|juniper|juniper|true
