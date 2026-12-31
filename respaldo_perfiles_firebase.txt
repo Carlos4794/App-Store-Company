@@ -5,4 +5,5 @@ admin|accesibilidadn|BLind accessibility|true|
 superadmin|kevinsanchezs|accesorios para jieshuo|true|
 admin|juniper|juniper|true|
 admin|eric436|Programar sin barreras.|true|
-admin|lily 18|Lily|true|
+admin|lili18|Lili|true|
+admin|saritamata|Sara Colorado|true|
